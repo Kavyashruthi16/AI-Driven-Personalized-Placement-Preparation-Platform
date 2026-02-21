@@ -1,0 +1,200 @@
+/* Resume Analyzer Styles */
+.resume-container {
+    padding: 2rem 1rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.resume-container .page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.resume-container .upload-section {
+    position: relative;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: var(--bg-card);
+    border-radius: 1rem;
+    border: 2px dashed var(--border);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.resume-container .upload-section:hover {
+    border-color: var(--primary);
+    background: rgba(14, 165, 233, 0.05);
+    /* Light blue tint on hover */
+}
+
+.resume-container input[type="file"] {
+    display: none;
+}
+
+.resume-container .upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    text-align: center;
+}
+
+.resume-container .upload-icon {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+.resume-container .upload-text {
+    font-size: 1.125rem;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.resume-container .analyze-btn {
+    width: 200px;
+    margin-top: 1rem;
+}
+
+.resume-container .upload-box {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.resume-container .remove-file-btn {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+    z-index: 10;
+}
+
+.resume-container .remove-file-btn:hover {
+    transform: scale(1.1);
+    background: #dc2626;
+}
+
+.resume-container .analysis-results {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.resume-container .score-card {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.resume-container .score-ring {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(var(--primary) 70%, #f1f5f9 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.resume-container .score-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.resume-container .score-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.resume-container .results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.resume-container .result-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.resume-container .result-card h3 {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.25rem;
+    color: var(--text-main);
+}
+
+.resume-container .keywords .keyword-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.resume-container .tag {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.resume-container .strengths li,
+.resume-container .weaknesses li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.resume-container .strengths li::before {
+    content: "✓";
+    color: var(--primary);
+    position: absolute;
+    left: 0;
+}
+
+.resume-container .weaknesses li::before {
+    content: "!";
+    color: orange;
+    position: absolute;
+    left: 0;
+}
+
+.resume-container .error-message {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+}

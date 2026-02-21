@@ -1,0 +1,147 @@
+.assessment-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.steps-indicator {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.steps-indicator::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #e2e8f0;
+    z-index: 0;
+    transform: translateY(-50%);
+}
+
+.steps-indicator span {
+    position: relative;
+    z-index: 1;
+    background: white;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    border: 2px solid #e2e8f0;
+    color: #64748b;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+.steps-indicator span.active {
+    border-color: #0ea5e9;
+    color: #0ea5e9;
+    background: #f0f9ff;
+}
+
+.steps-indicator span.completed {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.step-content {
+    animation: fadeIn 0.3s ease-out;
+}
+
+.step-content h2 {
+    color: #1e293b;
+    margin-bottom: 1.5rem;
+}
+
+.question-block {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.question-block p {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #334155;
+    font-size: 1.1rem;
+}
+
+.question-block label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    padding: 0.75rem;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.question-block label:hover {
+    background: #e2e8f0;
+}
+
+.question-block input[type="radio"] {
+    margin-right: 0.75rem;
+    width: auto;
+    /* Override global input width */
+    height: 1.25rem;
+    accent-color: var(--primary);
+    /* Use theme color */
+}
+
+.assessment-container textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 1.5rem;
+}
+
+.assessment-container textarea:focus {
+    outline: none;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+.assessment-container button {
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.assessment-container button:hover {
+    background: #0284c7;
+}
+
+.assessment-container button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
